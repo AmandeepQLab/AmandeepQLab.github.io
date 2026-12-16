@@ -32,7 +32,7 @@ without touching existing code.
 | Instrument I/O | VISA (pyvisa) |
 | Pulse control | Swabian Pulse Streamer 8/2 |
 | Real-time control | Quantum Machines OPX |
-| Imaging | Andor Neo 5.5 sCMOS |
+| Imaging | Andor Neo 5.5 sCMOS · heliCam C4 (Heliotis AG) |
 | Positioning | SmarAct closed-loop stages |
 | Signal generation | SRS SG386 |
 

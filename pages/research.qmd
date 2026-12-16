@@ -45,6 +45,22 @@ textures in novel materials at ambient conditions. An ongoing direction is micro
 quantum magnetic imaging using high-density NV ensembles, which eliminates the need for
 resonant microwave driving and extends the technique to magnetically sensitive samples.
 
+The lab recently commissioned a **heliCam C4 lock-in camera** (Heliotis AG, Switzerland) for
+background-free wide-field ODMR imaging. The C4 performs in-pixel lock-in demodulation: each
+of its 512 × 542 pixels integrates photocurrent in four quarter-period windows of a reference
+frequency (driven from our Pulse Streamer at ~1 kHz), outputting I and Q quadrature components
+while rejecting the DC fluorescence background before digitization. This eliminates the read-noise
+and laser-drift limits that constrain frame-subtraction on a conventional sCMOS camera, and is
+particularly suited to measuring small contrasts — such as the all-optical zero-field
+cross-relaxation feature. The camera is integrated into the existing 4f collection path alongside
+the Andor Neo sCMOS via a flip mirror, controlled through the NV Control Framework, and
+phase-locked to microwave modulation from a shared Pulse Streamer clock. The first wide-field
+lock-in ODMR measurement on a HiQuTe-1 diamond sample (December 2026, zero field) recovered the
+NV resonance at 2.872 GHz with a 17.2 MHz linewidth, consistent with the Andor measurement on the
+same sample.
+
+<!-- Add image here: assets/images/C4_lockin_ODMR_2026-12-15.png -->
+
 ---
 
 ## Neuromorphic Quantum Imaging
