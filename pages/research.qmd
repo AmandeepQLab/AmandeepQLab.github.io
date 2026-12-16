@@ -59,7 +59,7 @@ lock-in ODMR measurement on a HiQuTe-1 diamond sample (December 2026, zero field
 NV resonance at 2.872 GHz with a 17.2 MHz linewidth, consistent with the Andor measurement on the
 same sample.
 
-<!-- Add image here: assets/images/C4_lockin_ODMR_2026-12-15.png -->
+![Wide-field lock-in ODMR with heliCam C4 on HiQuTe-1 diamond at zero field (December 2026). Lorentzian fit at 2.872 GHz, FWHM 17.2 MHz; NV spot imaged on resonance (bright) and off resonance (dark).](../assets/images/C4_lockin_ODMR_2026-12-15.png)
 
 ---
 
