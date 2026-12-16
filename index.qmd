@@ -47,9 +47,9 @@ The Hebrew University of Jerusalem
 
 # Research Vision
 
-I am an experimental quantum physicist developing next-generation quantum sensing technologies based on solid-state spin defects. My research combines **quantum sensing**, **quantum magnetic imaging**, **precision instrumentation**, **quantum control**, **scientific software**, and **nanofabrication** to create experimental platforms for quantum science and emerging quantum technologies.
+I am an experimental quantum physicist working on quantum sensing technologies based on solid-state spin defects. My research combines **quantum sensing**, **quantum magnetic imaging**, **precision instrumentation**, **quantum control**, **scientific software**, and **nanofabrication** to build experimental platforms at the intersection of fundamental quantum science and real applications.
 
-My long-term research vision is to develop scalable quantum sensing platforms that bridge fundamental quantum physics with practical technologies for materials science, condensed matter physics, and biomedical applications. By integrating precision instrumentation, advanced quantum control, and scientific software, I aim to build experimental systems that enable new scientific discoveries and real-world quantum technologies.
+My current work spans quantum magnetic imaging of van der Waals and thin-film magnets, neuromorphic event-camera sensing, and open-source instrument control. The underlying thread is building experiments that are precise, reproducible, and extensible — from the hardware up.
 
 ---
 
@@ -173,7 +173,7 @@ Developing quantum devices through advanced microfabrication and materials chara
 
 ## NV Control Framework
 
-A modular Python framework for controlling and automating diamond NV center experiments with a scalable architecture for future instrumentation.
+A modular Python framework for controlling NV center experiments — instrument-abstracted, GUI-driven, and built for real lab use.
 
 **Technologies**
 
@@ -239,7 +239,7 @@ Buddhika Hondamuni et al., incl. Amandeep Singh, Nir Bar-Gill, and Dmitry Budker
 ---
 
 **[Quantum Imaging of Ferromagnetic van der Waals Magnetic Domain Structures at Ambient Conditions](https://pubs.acs.org/doi/10.1021/acsami.5c16352)**  
-Bindu\*, Amandeep Singh\*, et al. · *ACS Applied Materials & Interfaces* · 2025
+Bindu†, Amandeep Singh†, et al. · *ACS Applied Materials & Interfaces* · 2025
 
 ---
 

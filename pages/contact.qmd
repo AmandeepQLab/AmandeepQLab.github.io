@@ -3,7 +3,7 @@ title: "Contact"
 page-layout: full
 ---
 
-I am always open to discussions about quantum sensing, collaborations, open-source software, or general scientific exchange. Feel free to reach out.
+I am always open to discussions about quantum sensing, collaborations, open-source software, or general scientific exchange — drop me an email or find me on the platforms below.
 
 ---
 

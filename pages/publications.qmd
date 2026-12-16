@@ -4,7 +4,7 @@ page-layout: full
 toc: true
 ---
 
-# Publications
+## Publications
 
 My research focuses on **quantum information processing**, **quantum sensing**, **nitrogen-vacancy (NV) centers in diamond**, **quantum magnetic imaging**, and the development of experimental platforms for quantum technologies.
 
@@ -22,13 +22,12 @@ My research focuses on **quantum information processing**, **quantum sensing**, 
 
 - **Quantum Imaging of Ferromagnetic van der Waals Magnetic Domain Structures at Ambient Conditions**
 
-  Bindu*, **Amandeep Singh***, Amir Hen, Lukas Drago Čavar, Sebastian Maria Ulrich Schultheis, Shira Yochelis, Yossi Paltiel, Andrew F. May, Angela Wittmann, Mathias Kläui, Dmitry Budker, Hadar Steinberg and Nir Bar-Gill.
+  Bindu†, **Amandeep Singh**†, Amir Hen, Lukas Drago Čavar, Sebastian Maria Ulrich Schultheis, Israel Felner, Shira Yochelis, Yossi Paltiel, Andrew F. May, Angela Wittmann, Mathias Kläui, Dmitry Budker, Hadar Steinberg and Nir Bar-Gill. 
+  
+  [ACS Applied Materials & Interfaces 17, 63956–63967 (2025)](https://pubs.acs.org/doi/10.1021/acsami.5c16352)
 
-  *ACS Applied Materials & Interfaces* **17**, 63956–63967 (2025)
 
-  [Journal](https://pubs.acs.org/doi/10.1021/acsami.5c16352)
-
-  *\*Equal contribution.*
+  *\†Equal contribution.*
 
 ---
 
@@ -36,9 +35,7 @@ My research focuses on **quantum information processing**, **quantum sensing**, 
 
   Tao Xin, Liangyu Che, Cheng Xi, **Amandeep Singh**, Xinfang Nie, Jun Li, Ying Dong and Dawei Lu.
 
-  *Physical Review Letters* **126**, 110502 (2021)
-
-  [Journal](https://doi.org/10.1103/PhysRevLett.126.110502)
+  [Physical Review Letters 126, 110502 (2021)](https://doi.org/10.1103/PhysRevLett.126.110502)
 
 ---
 
@@ -46,9 +43,7 @@ My research focuses on **quantum information processing**, **quantum sensing**, 
 
   **Amandeep Singh**, Kavita Dorai and Arvind.
 
-  *European Physical Journal D* **74**, 168 (2020)
-
-  [Journal](https://doi.org/10.1140/epjd/e2020-10173-9)
+  [European Physical Journal D 74, 168 (2020)](https://doi.org/10.1140/epjd/e2020-10173-9)
 
 ---
 
@@ -56,9 +51,7 @@ My research focuses on **quantum information processing**, **quantum sensing**, 
 
   Akanksha Gautam, Varad R. Pande, **Amandeep Singh**, Kavita Dorai and Arvind.
 
-  *Physics Letters A* **384**(30), 126760 (2020)
-
-  [Journal](https://doi.org/10.1016/j.physleta.2020.126760)
+  [Physics Letters A 384(30), 126760 (2020)](https://doi.org/10.1016/j.physleta.2020.126760)
 
 ---
 
@@ -66,9 +59,7 @@ My research focuses on **quantum information processing**, **quantum sensing**, 
 
   **Amandeep Singh**, Akanksha Gautam, Kavita Dorai and Arvind.
 
-  *Physics Letters A* **383**(14), 1549–1554 (2019)
-
-  [Journal](https://doi.org/10.1016/j.physleta.2019.02.027)
+  [Physics Letters A 383(14), 1549–1554 (2019)](https://doi.org/10.1016/j.physleta.2019.02.027)
 
 ---
 
@@ -76,9 +67,7 @@ My research focuses on **quantum information processing**, **quantum sensing**, 
 
   **Amandeep Singh**, Kavita Dorai and Arvind.
 
-  *Quantum Information Processing* **17**, 334 (2018)
-
-  [Journal](https://doi.org/10.1007/s11128-018-2105-5)
+  [Quantum Information Processing 17, 334 (2018)](https://doi.org/10.1007/s11128-018-2105-5)
 
 ---
 
@@ -86,9 +75,7 @@ My research focuses on **quantum information processing**, **quantum sensing**, 
 
   **Amandeep Singh**, Harpreet Singh, Kavita Dorai and Arvind.
 
-  *Physical Review A* **98**, 032301 (2018)
-
-  [Journal](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.98.032301)
+  [Physical Review A 98, 032301 (2018)](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.98.032301)
 
 ---
 
@@ -96,9 +83,7 @@ My research focuses on **quantum information processing**, **quantum sensing**, 
 
   Akshay Gaikwad, Diksha Rehal, **Amandeep Singh**, Arvind and Kavita Dorai.
 
-  *Physical Review A* **97**, 022311 (2018)
-
-  [Journal](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.97.022311)
+  [Physical Review A 97, 022311 (2018)](https://journals.aps.org/pra/abstract/10.1103/PhysRevA.97.022311)
 
 ---
 
@@ -106,9 +91,7 @@ My research focuses on **quantum information processing**, **quantum sensing**, 
 
   **Amandeep Singh**, Arvind and Kavita Dorai.
 
-  *Physical Review A* **95**, 062318 (2017)
-
-  [Journal](http://journals.aps.org/pra/abstract/10.1103/PhysRevA.95.062318)
+  [Physical Review A 95, 062318 (2017)](http://journals.aps.org/pra/abstract/10.1103/PhysRevA.95.062318)
 
 ---
 
@@ -116,27 +99,17 @@ My research focuses on **quantum information processing**, **quantum sensing**, 
 
   **Amandeep Singh**, Arvind and Kavita Dorai.
 
-  *Physical Review A* **94**, 062309 (2016)
-
-  [Journal](http://journals.aps.org/pra/abstract/10.1103/PhysRevA.94.062309)
+  [Physical Review A 94, 062309 (2016)](http://journals.aps.org/pra/abstract/10.1103/PhysRevA.94.062309)
 
 ---
 
-# PhD Thesis
+## PhD Thesis
 
-- **Generation and Detection of Quantum Correlations and Entanglement on a Spin-Based Quantum Information Processor**
-
-  Indian Institute of Science Education and Research Mohali (2019)
-
-  [arXiv](https://arxiv.org/abs/1905.06121)
-
----
-# Scientific Activities
-
+**Generation and Detection of Quantum Correlations and Entanglement on a Spin-Based Quantum Information Processor**, Indian Institute of Science Education and Research Mohali (2019), [arXiv](https://arxiv.org/abs/1905.06121)
 
 ---
 
-# Conferences, Research Visits & Workshops
+## Conferences, Research Visits & Workshops
 
 - **MUQUABIS – Horizon Europe Project**, Berlin, Germany (10–12 Mar 2026)
 
@@ -324,7 +297,7 @@ My research focuses on **quantum information processing**, **quantum sensing**, 
 
 ---
 
-# Professional Service
+## Professional Service
 
 - Reviewer for **APS Physical Review** and **Physical Review Letters**.
 
@@ -332,7 +305,7 @@ My research focuses on **quantum information processing**, **quantum sensing**, 
 
 ---
 
-# Research Profiles
+## Research Profiles
 
 <div class="research-profiles">
 
